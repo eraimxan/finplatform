@@ -1,0 +1,42 @@
+/* ============================================================
+   Dashboard page
+   ============================================================ */
+
+.dash-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 40px 48px 64px;
+}
+.dash-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.page-title {
+  font-family: var(--display);
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.page-sub {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+@media (max-width: 1080px) {
+  .project-body {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chart-block {
+    grid-column: 1 / -1;
+  }
+}
